@@ -486,4 +486,6 @@ html[dir="rtl"] .ed-rail .lbl{letter-spacing:.02em}
 /* product detail photo gallery */
 .pgal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .pgal img{width:100%;height:260px;object-fit:cover;border-radius:var(--r-md);border:1px solid var(--line);display:block;background:#fff}
+.pc-media img.img-whole,.pgal img.img-whole{object-fit:contain;background:#fff}
+.pgal .pgal-wide{grid-column:1/-1}
 @media (max-width:560px){.pgal{grid-template-columns:1fr}.pgal img{height:220px}}

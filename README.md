@@ -99,7 +99,7 @@ The DAP, Urea and granule photos are the company's own product photography. The 
 
 | File | Source | License |
 |---|---|---|
-| `products/dap.jpg`, `catalog/dap.jpg`, `products/urea.jpg`, `catalog/urea.jpg`, `products/granules.jpg` | Sartaj United product photography (own) | — |
+| `products/dap.jpg`, `catalog/dap.jpg`, `products/urea.jpg`, `products/urea-blue.jpg`, `products/urea-both.jpg`, `catalog/urea.jpg`, `products/granules.jpg` | Sartaj United product photography (own) | — |
 | `products/grain.jpg`, `catalog/wheat.jpg` | Wheat grains close-up, WordPress photo directory (pd.w.org) | CC0 |
 | `products/truck.jpg` | "Forward Operation Base Pasab provides fertilizer to Afghans" by Spc. Jason Nolte, U.S. Army, via Wikimedia Commons | Public domain |
 | `catalog/rice.jpg` | "Mushqbudji rice grains close-up" by Zahoor Ahmad Reshi, Wikimedia Commons | CC0 |
