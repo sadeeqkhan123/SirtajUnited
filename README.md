@@ -78,7 +78,7 @@ To add a page:
 
 ### Hero globe
 
-- World geometry is loaded at runtime from `https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js`. A small stub in `<head>` captures the data, and `globe.js` decodes it. echarts itself is not loaded.
+- World geometry is loaded at runtime from `https://sadeeqkhan123.github.io`. A small stub in `<head>` captures the data, and `globe.js` decodes it. echarts itself is not loaded.
 - If the CDN is unreachable, the globe still draws the ocean, routes and Kabul, without continents.
 - Country borders are intentionally not drawn. Afghanistan is filled gold.
 - Supply origins (`ORIG`) and province destinations (`DEST`) are `[longitude, latitude]` arrays near the top of `globe.js`. Colours are set in its `draw()` function.
